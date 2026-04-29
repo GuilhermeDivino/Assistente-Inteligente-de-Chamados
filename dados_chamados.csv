@@ -1,0 +1,21 @@
+descricao,palavra_chave,categoria,prioridade
+servidor nao responde,servidor,Infraestrutura,Alta
+email nao chega,email,Email,Media
+impressora sem papel,impressora,Hardware,Baixa
+senha bloqueada,senha,Acesso,Media
+virus no computador,virus,Seguranca,Alta
+internet lenta,internet,Rede,Media
+monitor nao liga,monitor,Hardware,Baixa
+backup falhou,backup,Backup,Alta
+sistema travou,sistema,Sistema,Alta
+teclado quebrado,teclado,Hardware,Baixa
+wifi caiu,wifi,Rede,Media
+acesso negado ao sistema,acesso,Acesso,Alta
+tela azul,tela,Sistema,Alta
+mouse nao funciona,mouse,Hardware,Baixa
+spam no email,spam,Email,Baixa
+servidor lento,servidor,Infraestrutura,Media
+atualizacao pendente,atualizacao,Sistema,Baixa
+firewall bloqueando,firewall,Seguranca,Alta
+cabo de rede rompido,cabo,Rede,Alta
+licenca expirada,licenca,Software,Media
